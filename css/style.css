@@ -500,7 +500,7 @@ ul {
     left: 0;
     width: 4px;
     height: 100%;
-    background: var(--primary);
+    background: var(--card-accent, var(--primary));
     transition: width 0.3s ease;
 }
 
@@ -628,6 +628,14 @@ ul {
     font-size: 0.9rem;
     color: rgba(255, 255, 255, 0.8);
     font-weight: 700;
+}
+
+.gallery-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
 }
 
 /* ===== 푸터 ===== */

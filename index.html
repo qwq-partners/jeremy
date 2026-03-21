@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jeremy's World - 슈퍼카와 함께하는 나의 세상</title>
+    <meta name="description" content="2016년생 Jeremy의 개인 홈페이지. 슈퍼카, 게임, 과학을 좋아하는 꿈 많은 소년의 세상입니다.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏎️</text></svg>">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,10 +14,10 @@
 <body>
     <!-- 네비게이션 -->
     <nav class="navbar">
-        <div class="nav-logo">
+        <a href="#home" class="nav-logo">
             <span class="logo-icon">🏎️</span>
             <span class="logo-text">JEREMY</span>
-        </div>
+        </a>
         <ul class="nav-links">
             <li><a href="#home" class="active">홈</a></li>
             <li><a href="#about">자기소개</a></li>
@@ -208,46 +210,28 @@
             </h2>
             <div class="gallery-filter">
                 <button class="filter-btn active" data-filter="all">전체</button>
-                <button class="filter-btn" data-filter="supercar">슈퍼카</button>
-                <button class="filter-btn" data-filter="drawing">그림</button>
-                <button class="filter-btn" data-filter="daily">일상</button>
+                <button class="filter-btn" data-filter="lamborghini">람보르기니</button>
+                <button class="filter-btn" data-filter="ferrari">페라리</button>
+                <button class="filter-btn" data-filter="other">기타</button>
             </div>
             <div class="gallery-grid">
-                <div class="gallery-item" data-category="supercar">
-                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">
-                        <span>🏎️</span>
-                        <p>나의 첫 번째 미니카</p>
-                    </div>
+                <div class="gallery-item" data-category="lamborghini">
+                    <img src="images/lambo-aventador.svg" alt="람보르기니 아벤타도르" class="gallery-img">
                 </div>
-                <div class="gallery-item" data-category="supercar">
-                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #f1c40f, #f39c12);">
-                        <span>🏎️</span>
-                        <p>람보르기니 컬렉션</p>
-                    </div>
+                <div class="gallery-item" data-category="ferrari">
+                    <img src="images/ferrari-f40.svg" alt="페라리 F40" class="gallery-img">
                 </div>
-                <div class="gallery-item" data-category="drawing">
-                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #3498db, #2980b9);">
-                        <span>🎨</span>
-                        <p>내가 그린 슈퍼카</p>
-                    </div>
+                <div class="gallery-item" data-category="lamborghini">
+                    <img src="images/lambo-countach.svg" alt="람보르기니 쿤타치" class="gallery-img">
                 </div>
-                <div class="gallery-item" data-category="daily">
-                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">
-                        <span>📷</span>
-                        <p>즐거운 일상</p>
-                    </div>
+                <div class="gallery-item" data-category="ferrari">
+                    <img src="images/ferrari-488.svg" alt="페라리 488 GTB" class="gallery-img">
                 </div>
-                <div class="gallery-item" data-category="supercar">
-                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #e67e22, #d35400);">
-                        <span>🏎️</span>
-                        <p>페라리 모형</p>
-                    </div>
+                <div class="gallery-item" data-category="lamborghini">
+                    <img src="images/lambo-huracan.svg" alt="람보르기니 우라칸" class="gallery-img">
                 </div>
-                <div class="gallery-item" data-category="drawing">
-                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">
-                        <span>🎨</span>
-                        <p>미래의 자동차 디자인</p>
-                    </div>
+                <div class="gallery-item" data-category="other">
+                    <img src="images/mclaren-p1.svg" alt="맥라렌 P1" class="gallery-img">
                 </div>
             </div>
         </div>

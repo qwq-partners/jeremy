@@ -4,18 +4,22 @@ const navToggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');
 
 // 스크롤 시 네비게이션 스타일 변경
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-    } else {
-        navbar.classList.remove('scrolled');
-    }
-});
+if (navbar) {
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+}
 
 // 모바일 메뉴 토글
-navToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('open');
-});
+if (navToggle && navLinks) {
+    navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+    });
+}
 
 // 네비게이션 링크 클릭 시 모바일 메뉴 닫기
 document.querySelectorAll('.nav-links a').forEach(link => {
@@ -148,7 +152,6 @@ document.addEventListener('DOMContentLoaded', initGuestbook);
 document.querySelectorAll('.hobby-card').forEach(card => {
     const color = card.dataset.color;
     if (color) {
-        card.querySelector('.hobby-card::before');
         card.style.setProperty('--card-accent', color);
     }
 });

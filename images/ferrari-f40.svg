@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#1a0505"/>
+      <stop offset="100%" stop-color="#300a0a"/>
+    </linearGradient>
+    <linearGradient id="body4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cc1111"/>
+      <stop offset="50%" stop-color="#ee2222"/>
+      <stop offset="100%" stop-color="#aa0000"/>
+    </linearGradient>
+    <linearGradient id="shine4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <radialGradient id="wheel4">
+      <stop offset="0%" stop-color="#888"/>
+      <stop offset="40%" stop-color="#555"/>
+      <stop offset="70%" stop-color="#333"/>
+      <stop offset="100%" stop-color="#111"/>
+    </radialGradient>
+    <filter id="glow4">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="400" height="300" fill="url(#bg4)"/>
+
+  <circle cx="45" cy="45" r="1" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="170" cy="25" r="0.8" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="290" cy="50" r="1.1" fill="rgba(255,255,255,0.5)"/>
+  <circle cx="355" cy="30" r="0.7" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="220" cy="60" r="0.9" fill="rgba(255,255,255,0.4)"/>
+
+  <line x1="0" y1="130" x2="80" y2="130" stroke="rgba(255,50,50,0.12)" stroke-width="1"/>
+  <line x1="0" y1="150" x2="105" y2="150" stroke="rgba(255,50,50,0.08)" stroke-width="1"/>
+  <line x1="0" y1="170" x2="65" y2="170" stroke="rgba(255,50,50,0.1)" stroke-width="1"/>
+
+  <rect x="0" y="215" width="400" height="85" fill="rgba(255,255,255,0.03)"/>
+  <line x1="0" y1="215" x2="400" y2="215" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <rect x="15" y="240" width="40" height="2" rx="1" fill="rgba(255,255,255,0.08)"/>
+  <rect x="95" y="240" width="40" height="2" rx="1" fill="rgba(255,255,255,0.08)"/>
+  <rect x="175" y="240" width="40" height="2" rx="1" fill="rgba(255,255,255,0.08)"/>
+  <rect x="255" y="240" width="40" height="2" rx="1" fill="rgba(255,255,255,0.08)"/>
+  <rect x="335" y="240" width="40" height="2" rx="1" fill="rgba(255,255,255,0.08)"/>
+
+  <ellipse cx="200" cy="214" rx="135" ry="4" fill="rgba(0,0,0,0.5)"/>
+
+  <!-- F40 body - rounded nose, prominent rear wing -->
+  <path d="M65,207 L68,198 L72,190 L85,183 L115,176 L145,173 L168,173 L182,158 L195,148 L220,145 L248,146 L268,150 L280,158 L290,170 L305,175 L318,180 L325,185 L330,195 L332,207" fill="url(#body4)"/>
+
+  <path d="M72,190 L85,183 L115,176 L145,173 L168,173 L182,158 L195,148 L220,145 L248,146 L268,150 L262,160 L235,163 L200,165 L165,167 L135,170 L105,175 L82,183 Z" fill="url(#shine4)"/>
+
+  <!-- F40 rear wing (iconic) -->
+  <rect x="290" y="128" width="55" height="3" rx="1" fill="#aa0000"/>
+  <rect x="305" y="131" width="3" height="42" fill="#880000"/>
+  <rect x="330" y="131" width="3" height="42" fill="#880000"/>
+  <rect x="288" y="126" width="60" height="4" rx="2" fill="#cc1111"/>
+
+  <!-- Side strake/vent -->
+  <path d="M180,180 L210,178 L240,182 L248,190 L240,198 L210,200 L185,198 Z" fill="rgba(0,0,0,0.3)"/>
+  <line x1="190" y1="182" x2="190" y2="196" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+  <line x1="200" y1="181" x2="200" y2="197" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+  <line x1="210" y1="180" x2="210" y2="198" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+
+  <!-- Windows -->
+  <path d="M184,159 L195,150 L218,147 L245,148 L265,152 L278,160 L262,158 L235,155 L210,155 Z" fill="rgba(100,180,255,0.2)" stroke="rgba(255,255,255,0.12)" stroke-width="0.5"/>
+
+  <line x1="222" y1="155" x2="225" y2="200" stroke="rgba(0,0,0,0.25)" stroke-width="1"/>
+
+  <!-- Pop-up headlight -->
+  <rect x="70" y="184" width="14" height="5" rx="2" fill="rgba(0,0,0,0.4)"/>
+  <rect x="72" y="185" width="10" height="3" rx="1" fill="#ffee88" filter="url(#glow4)" opacity="0.8"/>
+
+  <!-- Round taillights (F40 signature) -->
+  <circle cx="328" cy="192" r="5" fill="#ff0000" filter="url(#glow4)" opacity="0.8"/>
+  <circle cx="328" cy="192" r="3" fill="#ff4444"/>
+
+  <circle cx="118" cy="208" r="16" fill="url(#wheel4)"/>
+  <circle cx="118" cy="208" r="11" fill="#222" stroke="#555" stroke-width="1"/>
+  <circle cx="118" cy="208" r="4" fill="#777"/>
+  <line x1="118" y1="198" x2="118" y2="218" stroke="#444" stroke-width="0.5"/>
+  <line x1="108" y1="208" x2="128" y2="208" stroke="#444" stroke-width="0.5"/>
+
+  <circle cx="295" cy="208" r="16" fill="url(#wheel4)"/>
+  <circle cx="295" cy="208" r="11" fill="#222" stroke="#555" stroke-width="1"/>
+  <circle cx="295" cy="208" r="4" fill="#777"/>
+  <line x1="295" y1="198" x2="295" y2="218" stroke="#444" stroke-width="0.5"/>
+  <line x1="285" y1="208" x2="305" y2="208" stroke="#444" stroke-width="0.5"/>
+
+  <text x="200" y="272" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="'Trebuchet MS',sans-serif" font-size="14" font-weight="bold" letter-spacing="3">F40</text>
+  <text x="200" y="288" text-anchor="middle" fill="rgba(255,80,80,0.6)" font-family="sans-serif" font-size="9" letter-spacing="5">FERRARI</text>
+</svg>
